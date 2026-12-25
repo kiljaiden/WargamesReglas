@@ -1,0 +1,15 @@
+## Interface: 30300
+## Title: Wargames |cffdf6003Reglas|r
+## Author: KilJaiden
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
+## Version: 5.4
+## IconTexture: Interface\AddOns\WargamesReglas\Media\Logo
+## OptionalDeps: RuleSeparator
+## Notes: Guarda las reglas de banda y lánzalas con un botón: alerta de banda y ventana emergente con "He leído y acepto". Addon de la hermandad Eternal Reapers (UltimoWoW) - Comunidad Wargames.
+## SavedVariables: WargamesReglasDB
+
+Canal.lua
+main.lua
+Sincronizar.lua
+Migrar.lua

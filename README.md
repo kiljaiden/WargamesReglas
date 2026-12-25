@@ -9,7 +9,7 @@ Las reglas de cada banda, listas para enviar con un clic y saber quién las ha a
 ![versión](https://img.shields.io/badge/versión-5.4-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> Los archivos de descarga se subirán pronto. Esta página ya explica todo lo que ofrece el addon.
+> **[Descargar la versión 5.4](https://github.com/kiljaiden/WargamesReglas/releases/latest)**
 
 ## Funciones
 
@@ -37,7 +37,7 @@ Las reglas de cada banda, listas para enviar con un clic y saber quién las ha a
 
 ## Instalación
 
-1. Descarga el archivo cuando esté disponible y descomprímelo.
+1. Descarga el ZIP de la [última versión](https://github.com/kiljaiden/WargamesReglas/releases/latest) y descomprímelo.
 2. Copia la carpeta en `World of Warcraft/Interface/AddOns`:
    - `WargamesReglas`
 3. Reinicia el juego y activa el addon en la pantalla de personajes.

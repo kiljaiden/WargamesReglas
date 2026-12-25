@@ -11,6 +11,10 @@ Las reglas de cada banda, listas para enviar con un clic y saber quién las ha a
 > [!NOTE]
 > **[Descargar la versión 5.4](https://github.com/kiljaiden/WargamesReglas/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Wargames Reglas en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Reglas

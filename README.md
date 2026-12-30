@@ -6,10 +6,10 @@
 
 Las reglas de cada banda, listas para enviar con un clic y saber quién las ha aceptado.
 
-![versión](https://img.shields.io/badge/versión-5.4-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-5.4.1-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 5.4](https://github.com/kiljaiden/WargamesReglas/releases/latest)**
+> **[Descargar la versión 5.4.1](https://github.com/kiljaiden/WargamesReglas/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Wargames Reglas en el juego" width="900">

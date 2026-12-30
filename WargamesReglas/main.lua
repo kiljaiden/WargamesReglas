@@ -12,7 +12,7 @@
 
 WargamesReglas = WargamesReglas or {}
 local RS = WargamesReglas
-RS.VERSION = "5.4"
+RS.VERSION = "5.4.1"
 RS.PREFIX = "RS5"
 local OLD_PREFIX = "RS_POPUPS"
 local LIMITE = 240
